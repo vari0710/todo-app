@@ -9,7 +9,7 @@
 </head>
 <body>
         <h1 style="font-size: 60px; display: flex; justify-content: center; align-items: center; margin-top: 30px; margin-bottom: 50px">
-            <span style="cont-size: 700px; font-weight: bold; color: #3B82F6">タスク</span>
+            <span style="font-size: 70px; font-weight: bold; color: #3B82F6">タスク</span>
             作成
         </h1>
 
